@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  $("h1").mouseover(function(){
+    $("h1").css("background-color", "yellow");
+  });
+});
+</script>
+</head>
+<body>
+
+<h1 title="h1 title">Bhai ki khobor(inner me)</h1>
+
+<script>
+    $(document).ready(function(){
+       let title= $("h1"). attr ("title");
+       alert (title);
+    });
+</script>
+
+</body>
+</html>
