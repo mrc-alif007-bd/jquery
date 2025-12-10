@@ -29,7 +29,8 @@ $(document).ready(function(){
     $("#division").change(function(){
         let divID = $("#division").val();
         $.post("district_list.php",{id: divID}, function(data){
-            alert(data);
+            //alert(data);
+            $("#district").html(data);
         })
     })
 });
